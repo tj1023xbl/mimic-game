@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: PonyuDev.SherpaOnnx.Editor::PonyuDev.SherpaOnnx.Editor.TtsInstall.Settings.TtsProjectSettings
   ttsEnabled: 1
   data:
-    activeProfileIndex: 2
+    activeProfileIndex: 1
     keepOnlyActiveProfile: 0
     buildOnlyActiveProfile: 0
     cache:

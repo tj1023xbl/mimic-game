@@ -406,7 +406,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MaskedMicCapture
   transcriber: {fileID: 61294730}
   tts: {fileID: 309277375}
-  maskingEnabled: 1
+  maskingEnabled: 0
   speechThreshold: 0.015
   hangoverSeconds: 0.6
   minSpeechSeconds: 0.3
@@ -754,7 +754,6 @@ GameObject:
   - component: {fileID: 538619264}
   - component: {fileID: 538619263}
   - component: {fileID: 538619262}
-  - component: {fileID: 538619267}
   - component: {fileID: 538619266}
   m_Layer: 6
   m_Name: Button
@@ -880,28 +879,9 @@ MonoBehaviour:
   _invertedPathToNearestParent: 
   _directChildren: []
   promptMessage: Use Keypad
-  door: {fileID: 544831680}
---- !u!114 &538619267
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 538619261}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5681fe548eb84304ea28a286062791f5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: PurrNet.Runtime::PurrNet.NetworkIdentity
-  _networkRules: {fileID: 0}
-  _visitiblityRules: {fileID: 0}
-  _isSetup: 0
-  _prefabId: -2147483648
-  _componentIndex: -2147483648
-  _shouldBePooled: 0
-  _parent: {fileID: 0}
-  _invertedPathToNearestParent: 
-  _directChildren: []
+  _door: {fileID: 544831680}
+  _milestone: {fileID: 11400000, guid: 82d31c3f67771db4bb8e6b11a9d4440b, type: 2}
+  _progressionManager: {fileID: 1344208594}
 --- !u!1 &544831677
 GameObject:
   m_ObjectHideFlags: 0
@@ -982,7 +962,7 @@ MonoBehaviour:
   _directChildren: []
   _animator: {fileID: 544831678}
   _ownerAuth: 1
-  _autoSyncParameters: 0
+  _autoSyncParameters: 1
   _dontSyncParameters: []
 --- !u!1 &692076632
 GameObject:
@@ -1011,8 +991,8 @@ RectTransform:
   m_GameObject: {fileID: 692076632}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1243903103}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2061,10 +2041,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -2229,6 +2209,61 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1344208593
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1344208595}
+  - component: {fileID: 1344208594}
+  m_Layer: 0
+  m_Name: ProgressionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1344208594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1344208593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42bf788374f92ee409b527b70f9d31e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  _networkRules: {fileID: 0}
+  _visitiblityRules: {fileID: 0}
+  _isSetup: 0
+  _prefabId: -2147483648
+  _componentIndex: -2147483648
+  _shouldBePooled: 0
+  _parent: {fileID: 0}
+  _invertedPathToNearestParent: 
+  _directChildren: []
+  milestones:
+  - {fileID: 11400000, guid: 82d31c3f67771db4bb8e6b11a9d4440b, type: 2}
+--- !u!4 &1344208595
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1344208593}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.00404, y: 0.00441, z: 0.01342}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1558769281
 GameObject:
   m_ObjectHideFlags: 0
@@ -2383,6 +2418,8 @@ MonoBehaviour:
   _invertedPathToNearestParent: 
   _directChildren: []
   promptMessage: Perform Task
+  _progressionManager: {fileID: 1344208594}
+  _gameDefinition: {fileID: 11400000, guid: 98699b17d702a324083e6742b6b65356, type: 2}
 --- !u!65 &1612784060
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3451,7 +3488,6 @@ GameObject:
   - component: {fileID: 2115257216}
   - component: {fileID: 2115257215}
   - component: {fileID: 2115257214}
-  - component: {fileID: 2115257218}
   - component: {fileID: 2115257213}
   m_Layer: 6
   m_Name: Button (1)
@@ -3482,7 +3518,9 @@ MonoBehaviour:
   _invertedPathToNearestParent: 
   _directChildren: []
   promptMessage: Use Keypad
-  door: {fileID: 544831680}
+  _door: {fileID: 544831680}
+  _milestone: {fileID: 0}
+  _progressionManager: {fileID: 0}
 --- !u!136 &2115257214
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -3578,27 +3616,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 180}
---- !u!114 &2115257218
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2115257212}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5681fe548eb84304ea28a286062791f5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: PurrNet.Runtime::PurrNet.NetworkIdentity
-  _networkRules: {fileID: 0}
-  _visitiblityRules: {fileID: 0}
-  _isSetup: 0
-  _prefabId: -2147483648
-  _componentIndex: -2147483648
-  _shouldBePooled: 0
-  _parent: {fileID: 0}
-  _invertedPathToNearestParent: 
-  _directChildren: []
 --- !u!1001 &543767830308749543
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3725,3 +3742,4 @@ SceneRoots:
   - {fileID: 1612784063}
   - {fileID: 89683634}
   - {fileID: 1793417976}
+  - {fileID: 1344208595}

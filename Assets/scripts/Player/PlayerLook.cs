@@ -9,7 +9,6 @@ public class PlayerLook : NetworkBehaviour
     public Camera _cam;
 
     private float _xRotation = 0f;
-
     private float _xSensitivity = 30f;
     private float _ySensitivity = 30f;
 
